@@ -23,6 +23,7 @@
 		<assets>
 			<icon>resources/icon.png</icon>
 		</assets>
+		<summary lang="ca_ES">Flashback (REminiscence)</summary>
 		<summary lang="cs_CZ">Flashback (REminiscence)</summary>
 		<summary lang="da_DK">Flashback (REminiscence)</summary>
 		<summary lang="en_GB">Flashback (REminiscence)</summary>
@@ -33,6 +34,7 @@
 		<summary lang="ru_RU">Flashback (REminiscence)</summary>
 		<summary lang="sv_SE">Flashback (REminiscence)</summary>
 		<summary lang="zh_CN">闪回（REminiscence）</summary>
+		<description lang="ca_ES">REminiscence és una reescriptura del motor que feia servir Flashback, el joc de Delphine Software del 1992.[CR][CR]Calen els fitxers de dades del joc (DOS, PC-CD, Amiga, Macintosh).</description>
 		<description lang="cs_CZ">REminiscence je přepsaná implementace enginu použitého ve hře Flashback z roku 1992 od Delphine Software.[CR][CR]Jsou vyžadovány datové soubory hry (DOS, PC-CD, Amiga, Macintosh).</description>
 		<description lang="da_DK">REminiscence er en omskrivning af den motor, der blev brugt i 1992 i spillet Flashback fra Delphine Software.[CR][CR]Spildatafilerne (DOS, PC-CD, Amiga, Macintosh) er påkrævede.</description>
 		<description lang="de_DE">REminiscence ist eine Überarbeitung der Engine des Spiels Flashback von Delphine Software aus dem Jahr 1992[CR][CR]Die Spieldatendateien (DOS, PC-CD, Amiga, Macintosh) werden benötigt.</description>
